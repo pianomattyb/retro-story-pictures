@@ -1,32 +1,32 @@
 [
   {
-    "headline": "Saylor Buys The Dip",
-    "image": "retro-01-saylor-buys-the-dip.png",
-    "source": "https://bitcoinmagazine.com/news/strategy-mstr-adds-1195-bitcoin",
-    "summary": "Strategy bought 1,195 more BTC for $71.5M between Nov 23\u201329 (avg $59,842), lifting holdings to 852,500 BTC, and spent $227.1M buying back STRC preferred stock. Michael Saylor announced it on X on Nov 30, the same day MSCI removed Strategy from its global indexes."
+    "headline": "The Quantum Scare",
+    "image": "retro-01-quantum-scare.png",
+    "source": "https://en.coinotag.com/bitcoin-falls-56269-nsa-encryption-warning",
+    "summary": "Bitcoin slid about 6% to $56,269 on Thursday after the NSA and two US agencies confirmed an AI-driven encryption finding on December 2, without naming the company or systems affected. Eight tech giants including Amazon, Apple, Google and Anthropic jointly urged a faster move to post-quantum cryptography, and $748 million in positions were liquidated in 24 hours."
   },
   {
-    "headline": "Six Billion Gone",
-    "image": "retro-02-six-billion-gone.png",
-    "source": "https://dailyargus.co.za/2026/12/01/bitcoin-price-rebounds-above-60k-amidst-unprecedented-6-2b-etf-outflows-analysts-predict-short-squeeze/",
-    "summary": "U.S. spot Bitcoin ETFs posted record November outflows of $6.2 billion \u2014 the worst month on record, beating June's $4.51 billion \u2014 with $423.45 million leaving on Monday alone for a ninth straight day of outflows. Bitcoin closed November down 23.12%."
+    "headline": "Worse Than That",
+    "image": "retro-02-worse-than-that.png",
+    "source": "https://en.coinotag.com/cloudflare-ceo-encryption-warning-bitcoin-53-billion",
+    "summary": "Cloudflare CEO Matthew Prince rattled crypto markets with a cryptic X reply — “There are things worse than that” — to a question about whether AI had cracked RSA-2048, then deleted it minutes later. He later posted that his firm was briefed on something big and urged urgent migration to post-quantum standards, as Bitcoin shed roughly $53 billion in market value."
   },
   {
-    "headline": "Back Over Sixty",
-    "image": "retro-03-back-over-sixty.png",
-    "source": "https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical",
-    "summary": "Bitcoin reclaimed $60,000, bouncing about 4% off an overnight low near $57,800, as Anthropic's encryption scare proved theoretical. Zcash jumped 10% to about $840."
+    "headline": "He Sold Half",
+    "image": "retro-03-he-sold-half.png",
+    "source": "https://en.coinotag.com/hunter-beast-sells-50-percent-bitcoin-quantum-risk",
+    "summary": "Hunter Beast, co-author of the BIP-360 quantum-defense proposal, disclosed on X that he sold roughly 50% of his bitcoin, citing cryptographic vulnerability risks and saying he felt “morally obligated” to tell followers. Bitcoin fell 5.4% over 24 hours as the disclosure spread through a market already rattled by the NSA warning."
   },
   {
-    "headline": "Ackman Calls The Rally",
-    "image": "retro-04-ackman-calls-the-rally.png",
-    "source": "https://en.coinotag.com/bill-ackman-stock-bull-run-hedge-fund-leverage-48",
-    "summary": "Bill Ackman calls a year-end stock bull run, citing hedge-fund net leverage down to about 48% of equity from above 80% in mid-2026. He also expects a 25-basis-point Fed hike on Dec 9."
+    "headline": "Cheaper Than Bitcoin",
+    "image": "retro-04-cheaper-than-bitcoin.png",
+    "source": "https://web3summits.io/jpmorgan-bitcoin-capitulation-strategy-nav/",
+    "summary": "JPMorgan says Strategy's stock now trades below the value of the bitcoin it holds — its valuation multiple has cratered to a record-low 0.88x, a classic sign the market has given up. Investors can effectively buy the company's bitcoin at a discount, and outflows from BlackRock's bitcoin ETF are running as heavy as any redemption phase this year."
   },
   {
-    "headline": "Huang Faces Congress",
-    "image": "retro-05-huang-faces-congress.png",
-    "source": "https://www.kxl.com/nvidias-jensen-huang-to-appear-for-questioning-on-capitol-hill-as-probes-begin/",
-    "summary": "Nvidia CEO Jensen Huang faces Congress today in a closed-door House interview at 9 AM ET over his affair with a suspected Chinese spy and whether Nvidia AI chips reached China. A public Senate Banking hearing follows Thursday, Dec 3."
+    "headline": "Fastest And Falling",
+    "image": "retro-05-fastest-and-falling.png",
+    "source": "https://www.kucoin.com/news/flash/blackrock-s-first-solana-report-1-790-tps-ethereum-leads-in-adoption",
+    "summary": "BlackRock's first report on smart-contract blockchains crowns Solana the busiest chain on earth — 1,790 transactions a second in October, at about a quarter of a cent each. Ethereum still leads where the money sits, with 51% of tokenized assets and 53% of stablecoins. The market shrugged: SOL traded near $70, well below both its major moving averages."
   }
 ]
