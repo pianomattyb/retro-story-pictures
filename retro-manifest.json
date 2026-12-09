@@ -1,1 +1,32 @@
-[{"headline":"The Quantum Crash","image":"retro-01-quantum-crash.png","source":"https://www.coinlive.com/news/bitcoin-crashes-11-as-tech-giants-raise-alarm-over-quantum","summary":"Bitcoin plunged more than 11% on Thursday to its lowest level since September 2024, falling below $54,000 and toward $51,000, after eight tech giants including Amazon, Apple, Google and Anthropic backed US government guidance urging a faster move to post-quantum cryptography. The drop triggered $1.79 billion in crypto liquidations in 24 hours, with Bitcoin alone accounting for about $1.14 billion."},{"headline":"The Great Wipeout","image":"retro-02-great-wipeout.png","source":"https://blazetrends.com/bitcoin-hits-50-855-low-as-ethereum-drops-to-1-480-and-xrp-falls/","summary":"Forced liquidations reached $2.81 billion over 24 hours across 287,835 traders, one of the largest wipeouts on record, with long bets accounting for $2.19 billion — $1.68 billion in BTC and $501.59 million in ETH, including a single $42.11 million BTC long closed on Hyperliquid. Ethereum fell to $1,480 and XRP to $0.835 alongside Bitcoin's slide."},{"headline":"Whales Are Selling","image":"retro-03-whales-selling.png","source":"https://coincentral.com/bitcoin-btc-price-slips-toward-51000-as-whales-move-coins-to-exchanges/","summary":"Bitcoin fell another 9.4% on Friday to $51,484.80, near a 28-month low, putting it on course for a 13.3% weekly loss — its ninth straight weekly decline. Glassnode ranked the past 24 hours among the biggest days for whale deposits to exchanges since 2023, and Santiment counted 17,900 transactions above $100,000, the most since early February."},{"headline":"Code Red","image":"retro-04-code-red.png","source":"https://coinmarketcap.com/cmc-ai/bitcoin/latest-updates/","summary":"Coinbase CEO Brian Armstrong declared a company-wide 'Code Red,' making post-quantum security a top priority through the end of 2026, while saying customer assets face no immediate threat. The SEC declined to comment on market-manipulation questions raised after Cloudflare CEO Matthew Prince warned about risks to Bitcoin's cryptography."},{"headline":"The Gold Rush","image":"retro-05-gold-rush.png","source":"https://www.kitco.com/news/off-the-wire/2026-12-03/gold-jumps-two-week-high-markets-brace-key-us-jobs-report","summary":"Gold gained 2% on Thursday to a two-week high, with spot reaching $3,753.76 an ounce, as softer-than-expected US jobs data and the crypto selloff drove investors toward bullion. Silver climbed 3.7% to $46.19, its highest in more than two weeks, ahead of Friday's nonfarm payrolls report."}]
+[
+  {
+    "headline": "Decision Day",
+    "image": "retro-01-decision-day.png",
+    "source": "https://panicdrop.substack.com/p/we-0912-daily-crypto-and-macro-news",
+    "summary": "The Federal Reserve announces its decision at 2:00 PM ET today, with markets pricing a roughly 99% chance of a 25-basis-point hike. The real test is the Summary of Economic Projections dot plot and Chair Powell's 2:30 PM press conference — that is where the market will take its cue."
+  },
+  {
+    "headline": "Whales Keep Buying",
+    "image": "retro-02-whales-keep-buying.png",
+    "source": "https://coincentral.com/bitcoin-btc-price-whales-accumulate-thousands-of-btc-ahead-of-fed-rate-decision/",
+    "summary": "A new wallet pulled 3,738 BTC (about $177 million) off FalconX, and another whale's five-day haul reached 2,500 BTC, as big holders stack ahead of the Fed call. Bitcoin holds the $47,000–$48,400 range while the whales load up."
+  },
+  {
+    "headline": "GameStop Dumps Bitcoin",
+    "image": "retro-03-gamestop-dumps-bitcoin.png",
+    "source": "https://www.odaily.news/en/post/5214332",
+    "summary": "GameStop sold its entire stash of 3,858 BTC for $328.7 million, closing out a roughly $500 million crypto bet at a loss of more than $150 million after buying near $85,200. The retail favorite is out of Bitcoin — for now."
+  },
+  {
+    "headline": "Hands Off the Code",
+    "image": "retro-04-hands-off-the-code.png",
+    "source": "https://www.notebookcheck.net/Anthropic-bans-using-Claude-to-break-widely-used-encryption.1472701.0.html",
+    "summary": "Anthropic tightened its policy on December 8, banning Claude from breaking widely used encryption, after Anthropic's and OpenAI's unreleased models separately found weaknesses in internet cryptography. It is not established whether Bitcoin's curve is affected — no claim either way has been proven."
+  },
+  {
+    "headline": "The Chip Heist",
+    "image": "retro-05-the-chip-heist.png",
+    "source": "https://8to5.eu/morning-briefing-9-december-2026/",
+    "summary": "The US Justice Department charged Megaspeed CEO Shuwei “Sam” Shao with conspiring to divert roughly $2.5 billion in Nvidia-equipped servers to China, using fake replica units to hide the scheme. One of the biggest chip-diversion cases ever brought."
+  }
+]
